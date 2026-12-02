@@ -1,5 +1,5 @@
-# 🌟 Eventra - AI-Powered Campus Event Discovery and Management Platform     
-
+   # 🌟 Eventra - AI-Powered Campus Event Discovery and Management Platform     
+   
 > **"Discover. Participate. Grow."** — *Never miss an opportunity on campus.*
 
 Eventra is a production-ready, full-stack campus event management platform. It eliminates fragmented campus communications by uniting students, faculty organizers (Teachers), and institutional coordinators (Edu Cell / SAC) on a high-performance system with strict role-based access control, locked institutional profile integrity, AI match recommendations, in-app notifications, smart reminders, and a tamper-evident audit history engine.
@@ -8,6 +8,60 @@ Eventra is a production-ready, full-stack campus event management platform. It e
 
 ## 🏛️ Exact User Roles & Permission Matrix     
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                            
 There are **EXACTLY THREE USER ROLES** on Eventra:
 
 | Capability / Feature | STUDENT | TEACHER (Faculty) | EDU CELL / SAC (Coordinator) |
