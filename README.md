@@ -1,4 +1,4 @@
-# 🌟 Eventra - AI-Powered Campus Event Discovery and Management Platform
+# 🌟 Eventra - AI-Powered Campus Event Discovery and Management Platform     
 
 > **"Discover. Participate. Grow."** — *Never miss an opportunity on campus.*
 
