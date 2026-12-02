@@ -6,7 +6,7 @@ Eventra is a production-ready, full-stack campus event management platform. It e
 
 ---
 
-## 🏛️ Exact User Roles & Permission Matrix
+## 🏛️ Exact User Roles & Permission Matrix     
 
 There are **EXACTLY THREE USER ROLES** on Eventra:
 
